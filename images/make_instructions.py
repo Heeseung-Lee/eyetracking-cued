@@ -27,12 +27,12 @@ FONT = '/System/Library/Fonts/Helvetica.ttc'
 
 # study numbers shown on the slides (keep in step with main.js)
 N_TEST_BLOCKS = 3
-N_TEST_TRIALS = 200  # per testing block (25 epochs of 8 flags)
+N_TEST_TRIALS = 168  # per testing block (21 epochs of 8 flags)
 N_SCREEN_BLOCKS = 2
 N_COMBO = (10, 7)  # correct in a row that pass screening block 1 / 2 (v10; v9: 16; v8: 10, 6)
 N_SCREEN_MAX = (80, 100)  # trial caps (v10v; v10s: 56, 90; v10n: 56, 112; v10m: 50, 100; v10: 70, 100; v9: 60; v8: 60, 80)
 TIME_RESP = 4  # v10: from the images' onset (all three together)
-DURATION_MIN = '45'
+DURATION_MIN = '40'
 BASE_PAY = 10
 SCREEN_BONUS = 0.5
 FAIL_PAY = (1.0, 1.3)  # total paid when stopped in screening block 1 / 2 (v10s; v10m: 1.0, 1.5; v10b: 1.2, 1.7; v10: v9: 1.0)

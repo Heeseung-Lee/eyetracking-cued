@@ -5,7 +5,7 @@ the place of ONE of the block's two informative features. Built from `sequential
 (screening, DataPipe saving, bot checks, payment) and `code_ResourceNormalization_3blocks`
 (testing: 3 type III blocks). PsychoJS, static files.
 
-## Design (`EXP_VERSION = 'cued-v1-...'`)
+## Design (`EXP_VERSION = 'cued-v2-...'`)
 
 - **Display:** the flag of `sequential_sample`; features on an upward-pointing equilateral triangle
   (side 0.21): **A top, B lower-left, C lower-right**, in every block. No fixation cross.
@@ -15,7 +15,7 @@ the place of ONE of the block's two informative features. Built from `sequential
 - **Screening (no ring):** block 1 type I, 10 correct in a row within 80 trials; block 2 type IV,
   7 in a row within 100 trials. Unlike `sequential_sample`, the informative feature of block 1 is at a
   random place (there: always the top), so that screening does not favor the top place.
-- **Testing:** 3 blocks x 200 trials (25 shuffled epochs of the 8 flags), new fractals per block.
+- **Testing:** 3 blocks x 168 trials (21 shuffled epochs of the 8 flags; `cued-v1`, tests only: 200 / 25), new fractals per block.
   The informative pairs are A+B, A+C and B+C, one per block (`idx_answer` 1 / 2 / 3). Both features of
   a pair are 75% predictive alone, the third 50%.
 - **Cue:** one feature of the pair, the same for the whole block.
@@ -31,8 +31,8 @@ the place of ONE of the block's two informative features. Built from `sequential
 - **Participants are told** that a white circle briefly marks one of the three places, not that
   the place is informative.
 - **Pay:** $10 + a bonus per testing block (P < 55%: -$0.50, 55-65%: $0, 65-80%: +$0.50, >= 80%:
-  +$1.00; total not below $0), so $10-13. Screen-outs $1.00 / $1.30. About 45 min (estimate, not
-  piloted).
+  +$1.00; total not below $0), so $10-13. Screen-outs $1.00 / $1.30. About 40 min (estimate from
+  `sequential_sample` v10v timing, not piloted).
 
 ## Data columns added (per trial, empty in screening)
 

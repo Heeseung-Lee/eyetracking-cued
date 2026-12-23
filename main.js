@@ -5,7 +5,7 @@
 // The three features (fractals) of a flag sit on the corners of an equilateral triangle that
 // points up: A top, B lower-left, C lower-right. All three appear together and stay on until the
 // response (F/K, 4 s). Screening (as in sequential_sample v10v/w): type I, then type IV, no cue.
-// Testing (as in ResourceNormalization_3blocks): 3 type III blocks of 200 trials, whose two
+// Testing (as in ResourceNormalization_3blocks): 3 type III blocks of 168 trials, whose two
 // informative features are A+B, A+C and B+C (one pair per block). New here: in the 0.5 s precue of
 // EVERY testing trial a white ring marks the place of ONE of the block's two informative features;
 // it is the same place for the whole block, and the ring goes off when the images appear.
@@ -54,7 +54,7 @@ function _localNumParam(name) {
 }
 
 // CHECK MODE: trials per testing block for a quick run-through. Set to null for the
-// real experiment (200 trials per block). Local check: ?ntest=<n>
+// real experiment (168 trials per block). Local check: ?ntest=<n>
 const CHECK_NTRIALS_TEST = _localNumParam('ntest');
 // CHECK MODE: trial cap per screening block. Set to null for the real experiment (80 and
 // 100 trials). Local check: ?nscreen=<n>
@@ -70,7 +70,7 @@ if (!LOCAL_TEST) {
 let redirect_url = FORM_URL_COMPLETED;
 
 // version of this experiment, saved with the data
-const EXP_VERSION = 'cued-v1-3x200-type3-cue1inf-block-precue05-scr80-100-base10-b55-65-80';
+const EXP_VERSION = 'cued-v2-3x168-type3-cue1inf-block-precue05-scr80-100-base10-b55-65-80';
 // ---- testing design -------------------------------------------------------------------
 // Each participant gets one of 12 conditions (block order x cue map):
 //   block order: the 6 orders of the informative pairs 1 = A+B, 2 = A+C, 3 = B+C
@@ -78,7 +78,7 @@ const EXP_VERSION = 'cued-v1-3x200-type3-cue1inf-block-precue05-scr80-100-base10
 //                informative but not cued once, and uninformative once.
 //                map 0: A+B -> A, A+C -> C, B+C -> B;  map 1: A+B -> B, A+C -> A, B+C -> C
 // condition = 2 * (block order index) + (cue map)
-const NSTMREP_TEST = 25;  // epochs of the 8 flags per testing block (25 x 8 = 200 trials)
+const NSTMREP_TEST = 21;  // epochs of the 8 flags per testing block (21 x 8 = 168 trials; cued-v1: 25), for a median of about 40 min
 const BLOCK_ORDERS = [[1, 2, 3], [1, 3, 2], [2, 1, 3], [2, 3, 1], [3, 1, 2], [3, 2, 1]];
 const PAIR_DIMS = {1: [0, 1], 2: [0, 2], 3: [1, 2]};  // informative features (0 = A, 1 = B, 2 = C)
 const CUE_MAPS = [{1: 0, 2: 2, 3: 1}, {1: 1, 2: 0, 3: 2}];  // cued feature per pair

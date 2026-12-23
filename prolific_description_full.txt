@@ -10,7 +10,7 @@ The study has two phases.
 
 
 
-2. Testing phase (3 blocks of 200 trials each)
+2. Testing phase (3 blocks of 168 trials each)
 
 - Each testing block uses a new set of images, so you will start by guessing again in each block.
 
@@ -68,4 +68,4 @@ You must use a laptop or desktop computer with a physical keyboard. The study ca
 
 
 
-Estimated duration: approximately 45 minutes
+Estimated duration: approximately 40 minutes
