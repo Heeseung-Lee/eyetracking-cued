@@ -149,7 +149,7 @@ const URL_CONDITION = (function () {
 // Set DATAPIPE_EXPERIMENT_ID from the DataPipe dashboard; with the placeholder the
 // experiment refuses to start (except in a local check, which downloads the CSV).
 const DATAPIPE_URL = 'https://pipe.jspsych.org/api/data/';
-const DATAPIPE_EXPERIMENT_ID = 'REPLACE_WITH_DATAPIPE_EXPERIMENT_ID';
+const DATAPIPE_EXPERIMENT_ID = 'tC7xqFr4aFYJ';
 const DATAPIPE_READY = (DATAPIPE_EXPERIMENT_ID.indexOf('REPLACE') !== 0);
 
 // testing condition, balanced across participants: DataPipe's "Assign conditions in sequence"
