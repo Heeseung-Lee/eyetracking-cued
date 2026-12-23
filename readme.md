@@ -51,9 +51,9 @@ Missed trials have no RT: do not forward-fill `key_resp.rt`.
 
 1. DataPipe: new experiment, validation off, **Assign conditions in sequence with 12 conditions**.
    Its ID is in `DATAPIPE_EXPERIMENT_ID` (set: `tC7xqFr4aFYJ`).
-2. New Google Forms with this study's Prolific codes: `FORM_URL_COMPLETED`, `FORM_URL_SCREENED_OUT`.
-3. Set all three in both `main.js` and `main-legacy-browsers.js` (the second is `main.js` without the
-   lines from `import { core` to `const { round } = util;`). Until then the experiment does not start online.
+2. Google Forms with this study's Prolific codes (set): `FORM_URL_COMPLETED`, `FORM_URL_SCREENED_OUT`.
+3. All three are set in both `main.js` and `main-legacy-browsers.js` (the second is `main.js` without the
+   lines from `import { core` to `const { round } = util;`).
 4. `index.html` still has the Prolific integrity token copied from `sequential_sample`; replace it if
    Prolific gives another one.
 5. In Prolific, exclude participants of the earlier versions.
