@@ -1,0 +1,71 @@
+In this study, you will act as a scout learning to identify military flags. On each trial, the three images of a flag appear all at once and stay on the screen until you respond. Decide within 4 seconds whether the flag belongs to Unit F or Unit K by pressing the F or K key. At first you will have to guess; you will learn the correct answers through the feedback after each choice: a message appears in the middle of the flag: Correct! (green), Incorrect! (red) or Late! (yellow; in the testing phase: "Late! Press F or K."). Please do not respond carelessly: responses faster than 0.4 seconds are followed by a 3-second warning.
+
+The study has two phases.
+
+1. Screening phase (2 blocks)
+
+- To pass screening block 1, make 10 correct choices in a row within 80 trials. To pass screening block 2, make 7 correct choices in a row within 100 trials. As soon as you do, the block ends immediately.
+
+- If you do not pass screening block 1, the study ends early and you will receive $1.00 in total. If you pass block 1 but not block 2, you will receive $1.30 in total. These amounts meet Prolific's minimum hourly rate for the median time spent by participants who do not pass the screening phase.
+
+
+
+2. Testing phase (3 blocks of 200 trials each)
+
+- Each testing block uses a new set of images, so you will start by guessing again in each block.
+
+- At the start of each testing trial, a white circle briefly marks one of the three places, before the images appear. There is no circle in the screening blocks.
+
+- Your bonus for each testing block depends on your percentage of correct choices (P) in that block. Chance performance is 50%.
+
+P < 55%: -$0.50
+
+55% ≤ P < 65%: $0
+
+65% ≤ P < 80%: +$0.50
+
+P ≥ 80%: +$1.00
+
+The bonuses of the three testing blocks are added up; your total bonus cannot go below $0.
+
+- If you complete all blocks, you will receive a $10 base payment plus your total testing bonus. The total payment for participants who complete the full study will range from $10 to $13.
+
+- Keys: keep your index fingers on F and K throughout the task.
+
+
+
+IMPORTANT: completion code (required for ANY payment)
+
+- At the end of the study (whether you complete it or are screened out), you will be redirected to a short Google Form containing your Prolific completion link and code.
+
+- You MUST use this link or code to finish your submission on Prolific. Without it, we cannot pay you anything, including the base payment and all bonuses.
+
+- Do NOT press Esc or close the window before you reach the Google Form. Please wait until the very end.
+
+
+
+No bots or automated tools
+
+- You must complete this study yourself. Using a bot, script, macro, auto-clicker, browser extension, AI agent, or any other automated tool to perform the task is not allowed.
+
+- This study runs automated checks for bots and automated tools. At the start, you will be asked to confirm that you agree to this by typing AGREE.
+
+- Submissions that are found to have used a bot or an automated tool will be rejected.
+
+- Any use of a bot or an automated tool will be reported to Prolific, which may result in penalties to your Prolific account, including suspension or permanent removal from the platform.
+
+
+
+One attempt only
+
+- You may take part in this study (Military Flag Identification Task) only once, including if you were screened out. If you start the study again, you will be paid according to your first attempt only.
+
+
+
+Requirements
+
+You must use a laptop or desktop computer with a physical keyboard. The study cannot be completed on a phone or tablet.
+
+
+
+Estimated duration: approximately 45 minutes

@@ -1,0 +1,16 @@
+You will act as a scout learning to identify military flags. On each trial, the three images of a flag appear at once. Press F (Unit F) or K (Unit K) within 4 seconds. At first you will have to guess; a message in the middle of the flag shows whether you were correct, incorrect or too late, so you can learn. Responses faster than 0.4 seconds are followed by a 3-second warning.
+
+1. Screening (2 blocks): Block 1: make 10 correct choices in a row within 80 trials. Block 2: 7 correct choices in a row within 100 trials. If you do not pass block 1, the study ends and you receive $1.00 in total; if you pass block 1 but not block 2, $1.30 in total.
+
+2. Testing (3 blocks of 200 trials, new images in each block): $10 base payment plus a bonus for each testing block based on your percentage correct (P):
+P < 55%: -$0.50 | 55–65%: $0 | 65–80%: +$0.50 | 80% or more: +$1.00 (total bonus never below $0)
+Total for completing the study: $10–13.
+
+In the testing blocks, a white circle briefly marks one of the three places at the start of each trial, before the images appear.
+
+IMPORTANT: At the end (completed or screened out), you will be redirected to a Google Form with your Prolific completion code. Without it, we cannot pay you anything. Do NOT press Esc or close the window before then.
+
+- No bots or automated tools (including AI agents and extensions). The study checks for them; submissions that use them will be rejected and reported to Prolific.
+- One attempt only, including if you were screened out.
+- Laptop or desktop with a physical keyboard required.
+- About 45 minutes.
