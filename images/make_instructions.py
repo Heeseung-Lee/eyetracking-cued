@@ -340,8 +340,8 @@ def slide8():
     ])
     y = center_lines(d, y + 2, [   # bonus rule (main.js _testIncent)
         'P < 55%: −$1.00',
-        '55% ≤ P < 65%: $0',
-        '65% ≤ P < 80%: +$1.00',
+        '55% ≤ P < 70%: $0',
+        '70% ≤ P < 80%: +$1.00',
         'P ≥ 80%: +$2.00',
         '(Your total bonus cannot go below $0.)',
     ], F_BODY)

@@ -70,7 +70,7 @@ if (!LOCAL_TEST) {
 let redirect_url = FORM_URL_COMPLETED;
 
 // version of this experiment, saved with the data
-const EXP_VERSION = 'cued-v4-3x200-type3-cue1inf-block-precue05-scr80-100-base10-b55-65-80-x2-fail120-180';
+const EXP_VERSION = 'cued-v5-3x200-type3-cue1inf-block-precue05-scr80-100-base10-b55-70-80-x2-fail120-180';
 // ---- testing design -------------------------------------------------------------------
 // Each participant gets one of 12 conditions (block order x cue map):
 //   block order: the 6 orders of the informative pairs 1 = A+B, 2 = A+C, 3 = B+C
@@ -132,14 +132,14 @@ function _cueRingOn() {
 function _ringsOff() {
   rings.forEach(function (r) { r.setAutoDraw(false); });
 }
-function _testIncent(p) {  // per testing block: -1 / 0 / +1 / +2 at 55 / 65 / 80% (cued-v1 to v3: half of this)
+function _testIncent(p) {  // per testing block: -1 / 0 / +1 / +2 at 55 / 70 / 80% (cued-v4: 55 / 65 / 80%; cued-v1 to v3: 65% and half the amounts)
   if (p < 0.55) { return -1.0; }
-  if (p < 0.65) { return 0; }
+  if (p < 0.7) { return 0; }
   if (p < 0.8) { return 1.0; }
   return 2.0;
 }
 function _bonusTable() {
-  return ('P < 55%: -$1.00\n55% \u2264 P < 65%: $0\n65% \u2264 P < 80%: +$1.00\nP \u2265 80%: +$2.00'
+  return ('P < 55%: -$1.00\n55% \u2264 P < 70%: $0\n70% \u2264 P < 80%: +$1.00\nP \u2265 80%: +$2.00'
     + '\n(Your total bonus cannot go below $0.)');
 }
 // Local check only: ?cond=<0..11> sets the condition
@@ -4069,7 +4069,7 @@ function feedback_blockRoutineBegin(snapshot) {
       if ((itraining === 0)) {
           // testing-block bonus by block accuracy (v5: no penalty; before v5: -0.5 / 0 / +0.5 / +1
           // at 55 / 60 / 75%)
-          incent = _testIncent(pcorrect); // -1 / 0 / +1 / +2 at 55 / 65 / 80%
+          incent = _testIncent(pcorrect); // -1 / 0 / +1 / +2 at 55 / 70 / 80%
           testing_bonus = (Math.round(((testing_bonus + incent) * 100)) / 100); // no float residue
           // completers get base + testing bonus (no negative bonus since v5; kept as a guard)
           total_payment = (base_payment + Math.max(0, testing_bonus));

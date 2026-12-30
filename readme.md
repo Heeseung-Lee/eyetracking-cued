@@ -5,7 +5,7 @@ the place of ONE of the block's two informative features. Built from `sequential
 (screening, DataPipe saving, bot checks, payment) and `code_ResourceNormalization_3blocks`
 (testing: 3 type III blocks). PsychoJS, static files.
 
-## Design (`EXP_VERSION = 'cued-v4-...'`)
+## Design (`EXP_VERSION = 'cued-v5-...'`)
 
 - **Display:** the flag of `sequential_sample`; features on an upward-pointing equilateral triangle
   (side 0.21): **A top, B lower-left, C lower-right**, in every block. No fixation cross.
@@ -30,8 +30,8 @@ the place of ONE of the block's two informative features. Built from `sequential
   Drawn from DataPipe when testing starts.
 - **Participants are told** that a white circle briefly marks one of the three places, not that
   the place is informative.
-- **Pay:** $10 + a bonus per testing block (P < 55%: -$1.00, 55-65%: $0, 65-80%: +$1.00, >= 80%:
-  +$2.00; total not below $0), so $10-16 (`cued-v1` to `v3`: half these bonuses, $10-13). Screen-outs $1.20 / $1.80 (`cued-v2`: $1.00 / $1.30). About 45 min (estimate from
+- **Pay:** $10 + a bonus per testing block (P < 55%: -$1.00, 55-70%: $0, 70-80%: +$1.00, >= 80%:
+  +$2.00; total not below $0), so $10-16 (`cued-v4`: the cut 70% was 65%; `cued-v1` to `v3`: 65% and half these bonuses, $10-13). Screen-outs $1.20 / $1.80 (`cued-v2`: $1.00 / $1.30). About 45 min (estimate from
   `sequential_sample` v10v timing, not piloted).
 
 ## Data columns added (per trial, empty in screening)
