@@ -18,17 +18,17 @@ The study has two phases.
 
 - Your bonus for each testing block depends on your percentage of correct choices (P) in that block. Chance performance is 50%.
 
-P < 55%: -$0.50
+P < 55%: -$1.00
 
 55% ≤ P < 65%: $0
 
-65% ≤ P < 80%: +$0.50
+65% ≤ P < 80%: +$1.00
 
-P ≥ 80%: +$1.00
+P ≥ 80%: +$2.00
 
 The bonuses of the three testing blocks are added up; your total bonus cannot go below $0.
 
-- If you complete all blocks, you will receive a $10 base payment plus your total testing bonus. The total payment for participants who complete the full study will range from $10 to $13.
+- If you complete all blocks, you will receive a $10 base payment plus your total testing bonus. The total payment for participants who complete the full study will range from $10 to $16.
 
 - Keys: keep your index fingers on F and K throughout the task.
 
