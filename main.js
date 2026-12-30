@@ -5,7 +5,7 @@
 // The three features (fractals) of a flag sit on the corners of an equilateral triangle that
 // points up: A top, B lower-left, C lower-right. All three appear together and stay on until the
 // response (F/K, 4 s). Screening (as in sequential_sample v10v/w): type I, then type IV, no cue.
-// Testing (as in ResourceNormalization_3blocks): 3 type III blocks of 168 trials, whose two
+// Testing (as in ResourceNormalization_3blocks): 3 type III blocks of 200 trials, whose two
 // informative features are A+B, A+C and B+C (one pair per block). New here: in the 0.5 s precue of
 // EVERY testing trial a white ring marks the place of ONE of the block's two informative features;
 // it is the same place for the whole block, and the ring goes off when the images appear.
@@ -37,8 +37,8 @@ const psychoJS = new PsychoJS({
 // link (completed vs screened out). The form is chosen on the final screen; there is
 // no cancellation URL, so quitting with Escape does not redirect.
 // TODO before the study: new forms with this study's Prolific completion links.
-const FORM_URL_COMPLETED = 'https://docs.google.com/forms/d/e/1FAIpQLScTzwPLHFSZ7WsyNyqujTuMSNHodUAm2Ce75dyQtexYiQuhpg/viewform?usp=publish-editor';
-const FORM_URL_SCREENED_OUT = 'https://docs.google.com/forms/d/e/1FAIpQLScwMa8LDB6KhLwZXmvmIHy6DTM4a2p-o7rR4IjLuC6I-9B1AA/viewform?usp=publish-editor';
+const FORM_URL_COMPLETED = 'https://docs.google.com/forms/d/e/1FAIpQLSe2x58CubrOIewMyHrlG3xYyVrhsh1UJ1bvcFxw0fkqPTBnFw/viewform?usp=publish-editor';
+const FORM_URL_SCREENED_OUT = 'https://docs.google.com/forms/d/e/1FAIpQLSez8sGfjpYyFJEg-2jDBtyNX6W0d82iBG_n97PuQK9CN8Revw/viewform?usp=publish-editor';
 
 // Running from this computer (http://localhost or 127.0.0.1) for a check: the results
 // are downloaded as a CSV instead of being sent to DataPipe, and the URL options below
@@ -54,7 +54,7 @@ function _localNumParam(name) {
 }
 
 // CHECK MODE: trials per testing block for a quick run-through. Set to null for the
-// real experiment (168 trials per block). Local check: ?ntest=<n>
+// real experiment (200 trials per block). Local check: ?ntest=<n>
 const CHECK_NTRIALS_TEST = _localNumParam('ntest');
 // CHECK MODE: trial cap per screening block. Set to null for the real experiment (80 and
 // 100 trials). Local check: ?nscreen=<n>
@@ -70,7 +70,7 @@ if (!LOCAL_TEST) {
 let redirect_url = FORM_URL_COMPLETED;
 
 // version of this experiment, saved with the data
-const EXP_VERSION = 'cued-v2-3x168-type3-cue1inf-block-precue05-scr80-100-base10-b55-65-80';
+const EXP_VERSION = 'cued-v3-3x200-type3-cue1inf-block-precue05-scr80-100-base10-b55-65-80-fail120-180';
 // ---- testing design -------------------------------------------------------------------
 // Each participant gets one of 12 conditions (block order x cue map):
 //   block order: the 6 orders of the informative pairs 1 = A+B, 2 = A+C, 3 = B+C
@@ -78,7 +78,7 @@ const EXP_VERSION = 'cued-v2-3x168-type3-cue1inf-block-precue05-scr80-100-base10
 //                informative but not cued once, and uninformative once.
 //                map 0: A+B -> A, A+C -> C, B+C -> B;  map 1: A+B -> B, A+C -> A, B+C -> C
 // condition = 2 * (block order index) + (cue map)
-const NSTMREP_TEST = 21;  // epochs of the 8 flags per testing block (21 x 8 = 168 trials; cued-v1: 25), for a median of about 40 min
+const NSTMREP_TEST = 25;  // epochs of the 8 flags per testing block (25 x 8 = 200 trials; cued-v2: 21), about 45 min
 const BLOCK_ORDERS = [[1, 2, 3], [1, 3, 2], [2, 1, 3], [2, 3, 1], [3, 1, 2], [3, 2, 1]];
 const PAIR_DIMS = {1: [0, 1], 2: [0, 2], 3: [1, 2]};  // informative features (0 = A, 1 = B, 2 = C)
 const CUE_MAPS = [{1: 0, 2: 2, 3: 1}, {1: 1, 2: 0, 3: 2}];  // cued feature per pair
@@ -1592,7 +1592,7 @@ async function experimentInit() {
   // total paid when stopped in screening (flat, screening bonus not added): at least Prolific's
   // $8/h minimum for the median screen-out time (v9: $1.00 for the ~7.4 min projected from v8 block-1
   // screen-outs with the 1.2 s window and the 3rd screening onset at 1.2 s; v8: $1.00 / $1.30 for block 1 / 2, projected ~7.2 / ~9.8 min). Before v7-pay: $1.00 + $0.50 per block passed (v6-fb075) or $0.50 + $0.50 (v5).
-  fail_payment_by_block = [1.0, 1.3]; // v10s (caps 56 / 90): median screen-out ~7.3 min (block 1, $8.2/h) / ~9.6 min (block 2, $8.2/h; $8/h = $1.28); v10n (56 / 112): block 2 ~10.8 min: median non-trial time 4.0 / 3.2 min (v8-v10 screen-outs) + 56 / (16 + 112) trials at ~3.6 s; v10b [1.2, 1.7]: projected screen-out ~8.7 min (block 1, $8.3/h) / ~12.1 min (block 2, $8.4/h) at ~3.55 s a trial (v10: [1.1, 1.4])
+  fail_payment_by_block = [1.2, 1.8]; // cued-v3: cued-v2 screen-outs took a median 6.9 / 11.9 min in the task, 1-2 min more on Prolific; cued-v2 [1.0, 1.3]: v10s (caps 56 / 90): median screen-out ~7.3 min (block 1, $8.2/h) / ~9.6 min (block 2, $8.2/h; $8/h = $1.28); v10n (56 / 112): block 2 ~10.8 min: median non-trial time 4.0 / 3.2 min (v8-v10 screen-outs) + 56 / (16 + 112) trials at ~3.6 s; v10b [1.2, 1.7]: projected screen-out ~8.7 min (block 1, $8.3/h) / ~12.1 min (block 2, $8.4/h) at ~3.55 s a trial (v10: [1.1, 1.4])
   fail_payment = fail_payment_by_block[0];
   screening_bonus_block = 0.5; // logged only (screening_bonus); not shown or paid since v7-pay
   screening_bonus = 0;
